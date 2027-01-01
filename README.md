@@ -25,6 +25,7 @@ Indie maker & digital tinkerer. Building things for fun.
 
 - **交流与反馈**：QQ 交流群 `1131310645` / [GitHub Issues](https://github.com/OpenFlux-Hub/openflux-hub/issues)
 - **赞助与支持**：[爱发电主页 (afdian.com/a/Kutaze)](https://afdian.com/a/Kutaze)
+- **个人联系**：kutaze@openflux.work
 
 ### 常用技术栈
 
